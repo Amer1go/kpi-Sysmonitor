@@ -52,7 +52,7 @@ public partial class MainForm : Form
     {
         var button = new Button
         {
-            Text = "Сгенерировать демо-данные за 7 дней",
+            Text = "Згенерувати демо-дані за 7 днів",
             Location = new Point(12, 267),
             Size = new Size(360, 32),
             UseVisualStyleBackColor = true
@@ -88,14 +88,14 @@ public partial class MainForm : Form
         _invoker.Run(command);
 
         _lastReport = command.Result;
-        tslStatus.Text = $"Отчёт построен: {cmbReport.Text}";
+        tslStatus.Text = $"Звіт побудовано: {cmbReport.Text}";
     }
 
     private void btnExport_Click(object? sender, EventArgs e)
     {
         if (_lastReport == null)
         {
-            MessageBox.Show("Сначала постройте отчёт.", "Экспорт");
+            MessageBox.Show("Спочатку побудуйте звіт.", "Експорт");
             return;
         }
 
@@ -108,20 +108,20 @@ public partial class MainForm : Form
             return;
 
         _invoker.Run(new ExportReportCommand(_reports, _lastReport, dialog.FileName));
-        tslStatus.Text = $"Отчёт сохранён: {dialog.FileName}";
+        tslStatus.Text = $"Звіт збережено: {dialog.FileName}";
     }
 
     private void btnApplySettings_Click(object? sender, EventArgs e)
     {
         ApplySettings();
         tslStatus.Text = _monitoring.IsRunning
-            ? "Настройки сохранены, применятся при следующем запуске"
-            : "Настройки применены";
+            ? "Налаштування збережено, застосуються під час наступного запуску"
+            : "Налаштування застосовано";
     }
 
     private void btnClearStats_Click(object? sender, EventArgs e)
     {
-        if (MessageBox.Show("Удалить всю собранную статистику?", "Подтверждение",
+        if (MessageBox.Show("Видалити всю зібрану статистику?", "Підтвердження",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes)
             return;
 
@@ -136,7 +136,7 @@ public partial class MainForm : Form
     {
         _invoker.Run(new GenerateDemoDataCommand(_history, _storage));
         UpdateRecordCount();
-        tslStatus.Text = "Демо-данные за 7 дней добавлены";
+        tslStatus.Text = "Демо-дані за 7 днів додано";
     }
 
     private void MainForm_FormClosing(object? sender, FormClosingEventArgs e)
@@ -157,9 +157,9 @@ public partial class MainForm : Form
         btnStart.Enabled = !running;
         btnStop.Enabled = running;
         grpSource.Enabled = !running;
-        lblStateValue.Text = running ? "Активен" : "Остановлен";
+        lblStateValue.Text = running ? "Активний" : "Зупинено";
         lblStateValue.ForeColor = running ? Color.Green : SystemColors.ControlText;
-        tslStatus.Text = running ? "Мониторинг запущен" : "Мониторинг остановлен";
+        tslStatus.Text = running ? "Моніторинг запущено" : "Моніторинг зупинено";
     }
 
     private void OnMonitorUpdated(MonitorSnapshot snapshot)
@@ -172,10 +172,10 @@ public partial class MainForm : Form
         lblRamValue.Text = $"{snapshot.UsedMb} / {snapshot.TotalMb} МБ";
 
         lblKeysValue.Text = snapshot.TotalKeys.ToString();
-        lblMouseValue.Text = $"{snapshot.TotalClicks} кликов, {snapshot.TotalDistancePx:0} px";
+        lblMouseValue.Text = $"{snapshot.TotalClicks} кліків, {snapshot.TotalDistancePx:0} px";
         lblWindowValue.Text = snapshot.ActiveWindow;
 
-        lblStateValue.Text = snapshot.IsIdle ? "Простой (пользователь отсутствует)" : "Активен";
+        lblStateValue.Text = snapshot.IsIdle ? "Простій (користувач відсутній)" : "Активний";
         lblStateValue.ForeColor = snapshot.IsIdle ? Color.DarkOrange : Color.Green;
 
         UpdateRecordCount();
@@ -183,7 +183,7 @@ public partial class MainForm : Form
 
     private void UpdateRecordCount()
     {
-        tslRecords.Text = $"Записей: {_history.Count}";
+        tslRecords.Text = $"Записів: {_history.Count}";
     }
 
     private void AddLog(string type, string description)

@@ -105,7 +105,7 @@ namespace SystemActivityMonitor.UI
             this.tabMonitor.Padding = new System.Windows.Forms.Padding(3);
             this.tabMonitor.Size = new System.Drawing.Size(876, 511);
             this.tabMonitor.TabIndex = 0;
-            this.tabMonitor.Text = "Мониторинг";
+            this.tabMonitor.Text = "Моніторинг";
             this.tabMonitor.UseVisualStyleBackColor = true;
 
             this.grpCurrent.Controls.Add(this.lblCpuCaption);
@@ -127,12 +127,12 @@ namespace SystemActivityMonitor.UI
             this.grpCurrent.Size = new System.Drawing.Size(560, 225);
             this.grpCurrent.TabIndex = 0;
             this.grpCurrent.TabStop = false;
-            this.grpCurrent.Text = "Текущее состояние";
+            this.grpCurrent.Text = "Поточний стан";
 
             this.lblCpuCaption.AutoSize = true;
             this.lblCpuCaption.Location = new System.Drawing.Point(15, 32);
             this.lblCpuCaption.Name = "lblCpuCaption";
-            this.lblCpuCaption.Text = "Процессор:";
+            this.lblCpuCaption.Text = "Процесор:";
 
             this.pbCpu.Location = new System.Drawing.Point(130, 29);
             this.pbCpu.Name = "pbCpu";
@@ -146,7 +146,7 @@ namespace SystemActivityMonitor.UI
             this.lblRamCaption.AutoSize = true;
             this.lblRamCaption.Location = new System.Drawing.Point(15, 64);
             this.lblRamCaption.Name = "lblRamCaption";
-            this.lblRamCaption.Text = "Память:";
+            this.lblRamCaption.Text = "Пам’ять:";
 
             this.pbRam.Location = new System.Drawing.Point(130, 61);
             this.pbRam.Name = "pbRam";
@@ -160,7 +160,7 @@ namespace SystemActivityMonitor.UI
             this.lblKeysCaption.AutoSize = true;
             this.lblKeysCaption.Location = new System.Drawing.Point(15, 96);
             this.lblKeysCaption.Name = "lblKeysCaption";
-            this.lblKeysCaption.Text = "Нажатий клавиш:";
+            this.lblKeysCaption.Text = "Натискань клавіш:";
 
             this.lblKeysValue.AutoSize = true;
             this.lblKeysValue.Location = new System.Drawing.Point(130, 96);
@@ -170,17 +170,17 @@ namespace SystemActivityMonitor.UI
             this.lblMouseCaption.AutoSize = true;
             this.lblMouseCaption.Location = new System.Drawing.Point(15, 126);
             this.lblMouseCaption.Name = "lblMouseCaption";
-            this.lblMouseCaption.Text = "Мышь:";
+            this.lblMouseCaption.Text = "Миша:";
 
             this.lblMouseValue.AutoSize = true;
             this.lblMouseValue.Location = new System.Drawing.Point(130, 126);
             this.lblMouseValue.Name = "lblMouseValue";
-            this.lblMouseValue.Text = "0 кликов, 0 px";
+            this.lblMouseValue.Text = "0 кліків, 0 px";
 
             this.lblWindowCaption.AutoSize = true;
             this.lblWindowCaption.Location = new System.Drawing.Point(15, 156);
             this.lblWindowCaption.Name = "lblWindowCaption";
-            this.lblWindowCaption.Text = "Активное окно:";
+            this.lblWindowCaption.Text = "Активне вікно:";
 
             this.lblWindowValue.AutoEllipsis = true;
             this.lblWindowValue.Location = new System.Drawing.Point(130, 156);
@@ -197,7 +197,7 @@ namespace SystemActivityMonitor.UI
             this.lblStateValue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.lblStateValue.Location = new System.Drawing.Point(130, 188);
             this.lblStateValue.Name = "lblStateValue";
-            this.lblStateValue.Text = "Остановлен";
+            this.lblStateValue.Text = "Зупинено";
 
             this.btnStart.Location = new System.Drawing.Point(590, 18);
             this.btnStart.Name = "btnStart";
@@ -219,7 +219,7 @@ namespace SystemActivityMonitor.UI
             this.lblLog.AutoSize = true;
             this.lblLog.Location = new System.Drawing.Point(12, 243);
             this.lblLog.Name = "lblLog";
-            this.lblLog.Text = "Журнал событий:";
+            this.lblLog.Text = "Журнал подій:";
 
             this.lvLog.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top
                 | System.Windows.Forms.AnchorStyles.Bottom)
@@ -238,11 +238,11 @@ namespace SystemActivityMonitor.UI
             this.lvLog.UseCompatibleStateImageBehavior = false;
             this.lvLog.View = System.Windows.Forms.View.Details;
 
-            this.colTime.Text = "Время";
+            this.colTime.Text = "Час";
             this.colTime.Width = 140;
             this.colType.Text = "Тип";
             this.colType.Width = 110;
-            this.colDescription.Text = "Описание";
+            this.colDescription.Text = "Опис";
             this.colDescription.Width = 580;
 
             this.tabReports.Controls.Add(this.lblReportType);
@@ -262,13 +262,13 @@ namespace SystemActivityMonitor.UI
             this.tabReports.Padding = new System.Windows.Forms.Padding(3);
             this.tabReports.Size = new System.Drawing.Size(876, 511);
             this.tabReports.TabIndex = 1;
-            this.tabReports.Text = "Отчёты";
+            this.tabReports.Text = "Звіти";
             this.tabReports.UseVisualStyleBackColor = true;
 
             this.lblReportType.AutoSize = true;
             this.lblReportType.Location = new System.Drawing.Point(12, 16);
             this.lblReportType.Name = "lblReportType";
-            this.lblReportType.Text = "Отчёт:";
+            this.lblReportType.Text = "Звіт:";
 
             this.cmbReport.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbReport.Location = new System.Drawing.Point(90, 12);
@@ -279,7 +279,7 @@ namespace SystemActivityMonitor.UI
             this.lblRenderer.AutoSize = true;
             this.lblRenderer.Location = new System.Drawing.Point(12, 50);
             this.lblRenderer.Name = "lblRenderer";
-            this.lblRenderer.Text = "Вид:";
+            this.lblRenderer.Text = "Вигляд:";
 
             this.cmbRenderer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbRenderer.Location = new System.Drawing.Point(90, 46);
@@ -290,7 +290,7 @@ namespace SystemActivityMonitor.UI
             this.lblFrom.AutoSize = true;
             this.lblFrom.Location = new System.Drawing.Point(390, 16);
             this.lblFrom.Name = "lblFrom";
-            this.lblFrom.Text = "С:";
+            this.lblFrom.Text = "З:";
 
             this.dtpFrom.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.dtpFrom.Location = new System.Drawing.Point(420, 12);
@@ -315,14 +315,14 @@ namespace SystemActivityMonitor.UI
             this.chkExcludeIdle.Location = new System.Drawing.Point(575, 14);
             this.chkExcludeIdle.Name = "chkExcludeIdle";
             this.chkExcludeIdle.TabIndex = 4;
-            this.chkExcludeIdle.Text = "Не учитывать простой";
+            this.chkExcludeIdle.Text = "Не враховувати простій";
             this.chkExcludeIdle.UseVisualStyleBackColor = true;
 
             this.btnBuildReport.Location = new System.Drawing.Point(575, 42);
             this.btnBuildReport.Name = "btnBuildReport";
             this.btnBuildReport.Size = new System.Drawing.Size(140, 30);
             this.btnBuildReport.TabIndex = 5;
-            this.btnBuildReport.Text = "Построить";
+            this.btnBuildReport.Text = "Побудувати";
             this.btnBuildReport.UseVisualStyleBackColor = true;
             this.btnBuildReport.Click += new System.EventHandler(this.btnBuildReport_Click);
 
@@ -330,7 +330,7 @@ namespace SystemActivityMonitor.UI
             this.btnExport.Name = "btnExport";
             this.btnExport.Size = new System.Drawing.Size(140, 30);
             this.btnExport.TabIndex = 6;
-            this.btnExport.Text = "Экспорт...";
+            this.btnExport.Text = "Експорт...";
             this.btnExport.UseVisualStyleBackColor = true;
             this.btnExport.Click += new System.EventHandler(this.btnExport_Click);
 
@@ -353,7 +353,7 @@ namespace SystemActivityMonitor.UI
             this.tabSettings.Padding = new System.Windows.Forms.Padding(3);
             this.tabSettings.Size = new System.Drawing.Size(876, 511);
             this.tabSettings.TabIndex = 2;
-            this.tabSettings.Text = "Настройки";
+            this.tabSettings.Text = "Налаштування";
             this.tabSettings.UseVisualStyleBackColor = true;
 
             this.grpSource.Controls.Add(this.rbReal);
@@ -363,7 +363,7 @@ namespace SystemActivityMonitor.UI
             this.grpSource.Size = new System.Drawing.Size(360, 90);
             this.grpSource.TabIndex = 0;
             this.grpSource.TabStop = false;
-            this.grpSource.Text = "Источник данных";
+            this.grpSource.Text = "Джерело даних";
 
             this.rbReal.AutoSize = true;
             this.rbReal.Checked = true;
@@ -371,14 +371,14 @@ namespace SystemActivityMonitor.UI
             this.rbReal.Name = "rbReal";
             this.rbReal.TabIndex = 0;
             this.rbReal.TabStop = true;
-            this.rbReal.Text = "Реальные данные Windows";
+            this.rbReal.Text = "Реальні дані Windows";
             this.rbReal.UseVisualStyleBackColor = true;
 
             this.rbSimulated.AutoSize = true;
             this.rbSimulated.Location = new System.Drawing.Point(15, 54);
             this.rbSimulated.Name = "rbSimulated";
             this.rbSimulated.TabIndex = 1;
-            this.rbSimulated.Text = "Симуляция (демо-данные)";
+            this.rbSimulated.Text = "Симуляція (демо-дані)";
             this.rbSimulated.UseVisualStyleBackColor = true;
 
             this.grpParams.Controls.Add(this.lblInterval);
@@ -390,12 +390,12 @@ namespace SystemActivityMonitor.UI
             this.grpParams.Size = new System.Drawing.Size(360, 95);
             this.grpParams.TabIndex = 1;
             this.grpParams.TabStop = false;
-            this.grpParams.Text = "Параметры";
+            this.grpParams.Text = "Параметри";
 
             this.lblInterval.AutoSize = true;
             this.lblInterval.Location = new System.Drawing.Point(15, 30);
             this.lblInterval.Name = "lblInterval";
-            this.lblInterval.Text = "Интервал замеров, сек:";
+            this.lblInterval.Text = "Інтервал вимірювань, с:";
 
             this.nudInterval.Location = new System.Drawing.Point(230, 27);
             this.nudInterval.Maximum = new decimal(new int[] { 60, 0, 0, 0 });
@@ -408,7 +408,7 @@ namespace SystemActivityMonitor.UI
             this.lblIdleThreshold.AutoSize = true;
             this.lblIdleThreshold.Location = new System.Drawing.Point(15, 62);
             this.lblIdleThreshold.Name = "lblIdleThreshold";
-            this.lblIdleThreshold.Text = "Порог простоя, мин:";
+            this.lblIdleThreshold.Text = "Поріг простою, хв:";
 
             this.nudIdleThreshold.Location = new System.Drawing.Point(230, 59);
             this.nudIdleThreshold.Maximum = new decimal(new int[] { 60, 0, 0, 0 });
@@ -422,7 +422,7 @@ namespace SystemActivityMonitor.UI
             this.btnApplySettings.Name = "btnApplySettings";
             this.btnApplySettings.Size = new System.Drawing.Size(175, 32);
             this.btnApplySettings.TabIndex = 2;
-            this.btnApplySettings.Text = "Применить";
+            this.btnApplySettings.Text = "Застосувати";
             this.btnApplySettings.UseVisualStyleBackColor = true;
             this.btnApplySettings.Click += new System.EventHandler(this.btnApplySettings_Click);
 
@@ -430,7 +430,7 @@ namespace SystemActivityMonitor.UI
             this.btnClearStats.Name = "btnClearStats";
             this.btnClearStats.Size = new System.Drawing.Size(175, 32);
             this.btnClearStats.TabIndex = 3;
-            this.btnClearStats.Text = "Очистить статистику";
+            this.btnClearStats.Text = "Очистити статистику";
             this.btnClearStats.UseVisualStyleBackColor = true;
             this.btnClearStats.Click += new System.EventHandler(this.btnClearStats_Click);
 
@@ -447,7 +447,7 @@ namespace SystemActivityMonitor.UI
             this.tslStatus.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
 
             this.tslRecords.Name = "tslRecords";
-            this.tslRecords.Text = "Записей: 0";
+            this.tslRecords.Text = "Записів: 0";
 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;

@@ -1,3 +1,4 @@
+using System.Globalization;
 using SystemActivityMonitor.Collections;
 using SystemActivityMonitor.Services;
 using SystemActivityMonitor.UI;
@@ -9,6 +10,12 @@ internal static class Program
     [STAThread]
     static void Main()
     {
+        var culture = new CultureInfo("uk-UA");
+        CultureInfo.DefaultThreadCurrentCulture = culture;
+        CultureInfo.DefaultThreadCurrentUICulture = culture;
+        Thread.CurrentThread.CurrentCulture = culture;
+        Thread.CurrentThread.CurrentUICulture = culture;
+
         ApplicationConfiguration.Initialize();
 
         var history = new ActivityHistory();
